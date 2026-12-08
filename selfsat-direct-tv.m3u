@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://github.com/v-epg/as-epg/raw/main/astro_epg.xml,https://raw.githubusercontent.com/AqFad2811/epg/main/unifitv.xml,https://walpak1.github.io/epg/my.xml,https://www.open-epg.com/files/taiwan.xml.gz,https://www.open-epg.com/files/hongkong.xml.gz,https://www.open-epg.com/files/lithuania.xml.gz,https://www.open-epg.com/files/malaysia.xml.gz,https://github.com/joaquinito2036-rgb/iptvfast/raw/refs/heads/main/output/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://www.open-epg.com/files/slovakia.xml.gz,https://github.com/walpak1/epg/raw/refs/heads/gh-pages/amazon.xml,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/refs/heads/master/SamsungTVPlus/all.xml,https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz" refresh="2" max-conn="1" refresh="4" billed-msg="Selfsat Direct TV"
+#EXTM3U url-tvg="https://github.com/v-epg/as-epg/raw/main/astro_epg.xml,https://raw.githubusercontent.com/AqFad2811/epg/main/unifitv.xml,https://walpak1.github.io/epg/my.xml,https://www.open-epg.com/files/taiwan.xml.gz,https://www.open-epg.com/files/hongkong.xml.gz,https://www.open-epg.com/files/lithuania.xml.gz,https://www.open-epg.com/files/malaysia.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://www.open-epg.com/files/slovakia.xml.gz,https://github.com/walpak1/epg/raw/refs/heads/gh-pages/amazon.xml,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/refs/heads/master/SamsungTVPlus/all.xml,https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz" refresh="2" max-conn="1" refresh="4" billed-msg="Selfsat Direct TV"
 
 
 #############################################################FTA/Local##################################################################
@@ -50,7 +50,7 @@ https://d25tgymtnqzu8s.cloudfront.net/live/media0/okey1/DASH/okey1.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://d1sq2slp9afh7o.cloudfront.net/smil:fitrah/playlist.m3u8
 
-#EXTINF:-1  group-title="FTA/Local" tvg-id="astro149" tvg-chno="114" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F4935E21-02B4-4697-BEC4-671EB6034217/0-16x9.png?width=530",TV Alhijrah
+#EXTINF:-1  group-title="FTA/Local" tvg-id="astro149" tvg-chno="114" tvg-logo="https://7d8zpfv0fh.tenbytecdn.com/web-assets/images/channels/e725be7c-615d-42bd-9399-fef5cf386ecb/banner.png",TV Alhijrah
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=41a42fb5af457501c11bb9b158d5a110:57a8d6f9e3832887db18ea6071118736
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
@@ -167,7 +167,7 @@ https://abslive.akamaized.net/dash/live/2099522/glife3/manifest.mpd
 #KODIPROP:inputstream.adaptive.common_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36&Referer=https://www.iwanttfc.com/&Origin=https://www.iwanttfc.com
 https://abslive.akamaized.net/dash/live/2099522/gnews3/manifest.mpd
 
-#EXTINF:-1  group-title="FTA/Local" tvg-id="48fda49903a4b08c" tvg-chno="185" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/logo-2-1/a5450a25-0094-472c-8ae3-aab26acdf2e3-width400-height200.png",Christmas By Rakuten TV
+#EXTINF:-1  group-title="FTA/Local" tvg-id="Local.Programming.Dummy.us" tvg-chno="185" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/logo-2-1/a5450a25-0094-472c-8ae3-aab26acdf2e3-width400-height200.png",Christmas By Rakuten TV
 https://family-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6203-playout/master.m3u8
 
 ################################################################Oriental################################################################
@@ -277,10 +277,10 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/2308/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/403/default_primary.mpd
 
-#EXTINF:-1  group-title="Oriental" tvg-id="cd98c8d15df213be" tvg-chno="221" tvg-logo="http://img.platform.wurl.dev/channel/2306/lg/18f4da/LG-Logo-PNG-100x100_v2.png",TravelON
+#EXTINF:-1  group-title="Oriental" tvg-id="Local.Programming.Dummy.us" tvg-chno="221" tvg-logo="http://img.platform.wurl.dev/channel/2306/lg/18f4da/LG-Logo-PNG-100x100_v2.png",TravelON
 https://25ab864b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctc2dfVHJhdmVsT04tSW50ZXJuYXRpb25hbF9ITFM/playlist.m3u8
 
-#EXTINF:-1  group-title="Oriental" tvg-id="3559ab65bf8a9936" tvg-chno="222" tvg-logo="http://img.platform.wurl.dev/channel/2307/lg/d52c5f/LG-Logo-PNG-100x100_v2.png",TrendON
+#EXTINF:-1  group-title="Oriental" tvg-id="Local.Programming.Dummy.us" tvg-chno="222" tvg-logo="http://img.platform.wurl.dev/channel/2307/lg/d52c5f/LG-Logo-PNG-100x100_v2.png",TrendON
 https://b84f7c3a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctc2dfVHJlbmRPTi1JbnRlcm5hdGlvbmFsX0hMUw/playlist.m3u8
 
 #EXTINF:-1  group-title="Oriental" tvg-id="astro161" tvg-chno="223" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/63/KBS_World_2009.svg/revision/latest?cb=20230831105001",KBS World
@@ -305,7 +305,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5211/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_4/dash.mpd
 
-#EXTINF:-1  group-title="Oriental" tvg-id="546d77c2eb390e93" tvg-chno="227" tvg-logo="http://img.platform.wurl.dev/channel/2305/lg/f341ce/LG-Logo-PNG-100x100_v2.png",FoodON
+#EXTINF:-1  group-title="Oriental" tvg-id="Local.Programming.Dummy.us" tvg-chno="227" tvg-logo="http://img.platform.wurl.dev/channel/2305/lg/f341ce/LG-Logo-PNG-100x100_v2.png",FoodON
 https://e8aad8e4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctc2dfRm9vZE9OLUludGVybmF0aW9uYWxfSExT/playlist.m3u8
 
 #EXTINF:-1  group-title="Oriental" tvg-id="ClassicMovies.hk" tvg-chno="229" tvg-logo="https://smart.946985.filegear-sg.me/logo/粤语片台.png",TVB Classic Movies
@@ -558,7 +558,7 @@ https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8
 #EXTINF:-1  group-title="News" tvg-id="Sky.News.HD.uk" tvg-chno="417" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/18/Sky_News_Logo_Dark.svg/revision/latest?cb=20230506062909",Sky News
 https://xumo-drct-skynews-nc91a.fast.nbcuni.com/live/master.m3u8
 
-#EXTINF:-1  group-title="News" tvg-id="cnaoriginals" tvg-chno="418" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/epg-images/CNA/cna_logo.png",CNA Originals
+#EXTINF:-1  group-title="News" tvg-id="CNA.Originals.us" tvg-chno="418" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/epg-images/CNA/cna_logo.png",CNA Originals
 https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/ts-us-w2-n1/playlist/amg01082-cnafast-cnanews-rlaxxus/playlist.m3u8
 
 #EXTINF:-1  group-title="News" tvg-id="astro160" tvg-chno="421" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/07/BERNAMA2008.png/revision/latest?cb=20231218101320",Bernama TV
@@ -683,7 +683,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5071/default_primary.mpd
 #EXTINF:-1  group-title="Knowledge" tvg-id="EnglishClubTV.sk" tvg-chno="513" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/af/English_Club_TV.svg/revision/latest?cb=20200101202615",English Club TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 
-#EXTINF:-1  group-title="Knowledge" tvg-id="XUMO_99951218" tvg-chno="514" tvg-logo="https://github.com/astroifc2010/Selfsat-Direct-TV/blob/main/Selfsat%20Direct%20TV%20Logo%20Gallery/SDTVNATUREW.jpg?raw=true",Selfsat Nature & Wildlife
+#EXTINF:-1  group-title="Knowledge" tvg-id="99951218" tvg-chno="514" tvg-logo="https://github.com/astroifc2010/Selfsat-Direct-TV/blob/main/Selfsat%20Direct%20TV%20Logo%20Gallery/SDTVNATUREW.jpg?raw=true",Selfsat Nature & Wildlife
 https://dbrb49pjoymg4.cloudfront.net/10001/99951218/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951218
 
 #EXTINF:-1  group-title="Knowledge" tvg-id="PULSEDocumentaries.hk" tvg-chno="515" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/lightning/WildStuff/Wild_Stuff_LG_Artworks/Wild%20Stuff_400x200.png",Wild Stuff
@@ -722,7 +722,7 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://d1sq2slp9afh7o.cloudfront.net/smil:jr/playlist.m3u8
 
-#EXTINF:-1  group-title="Kids" tvg-id="XUMO_99991107" tvg-chno="556" tvg-logo="https://github.com/astroifc2010/Selfsat-Direct-TV/blob/main/Selfsat%20Direct%20TV%20Logo%20Gallery/SDTVKIDS.jpg?raw=true",Selfsat Kids
+#EXTINF:-1  group-title="Kids" tvg-id="99991107" tvg-chno="556" tvg-logo="https://github.com/astroifc2010/Selfsat-Direct-TV/blob/main/Selfsat%20Direct%20TV%20Logo%20Gallery/SDTVKIDS.jpg?raw=true",Selfsat Kids
 https://dbrb49pjoymg4.cloudfront.net/10001/99991107/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991107
 
 #EXTINF:-1  group-title="Kids" tvg-id="astro371" tvg-chno="557" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/51/Cartoon_Network_2010_2.svg/revision/latest?cb=20220629135653",Cartoon Network
@@ -836,7 +836,7 @@ https://s7770.cdn.mytvnet.vn/pkg20/live_dzones/bbclifestyle.smil/manifest.mpd
 #EXTINF:-1  group-title="Variety" tvg-id="Concerto.hk" tvg-chno="618" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/CONCERTO400x200.png",Concerto
 https://amg01076-amg01076c14-mytvsuper-apac-7914.playouts.now.amagi.tv/playlist/amg01076-lightning-concerto-mytvsuperapac/playlist.m3u8
 
-#EXTINF:-1  group-title="Variety" tvg-id="aweplus" tvg-chno="619" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/AWeplus_logo.png",AWE Plus
+#EXTINF:-1  group-title="Variety" tvg-id="AWE.Plus.us" tvg-chno="619" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/AWeplus_logo.png",AWE Plus
 https://amg00450-amg00450c4-rlaxx-gb-7704.playouts.now.amagi.tv/playlist/amg00450-herringnetworkfast-aweplus-rlaxxgb/playlist.m3u8
 
 #EXTINF:-1  group-title="Variety" tvg-id="astro447" tvg-chno="620" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/11/Lifetime_2020.svg/revision/latest?cb=20200203171509",Lifetime
@@ -864,7 +864,7 @@ https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/maste
 #EXTINF:-1  group-title="Variety" tvg-id="plex.tv.Qello.Concerts.plex" tvg-chno="625" tvg-logo="https://image.xumo.com/v1/channels/channel/99984095/400x200.png?type=white_cropped",Qello Concerts By Stingray
 https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
 
-#EXTINF:-1  group-title="Variety" tvg-id="XUMO_99991364" tvg-chno="626" tvg-logo="https://github.com/astroifc2010/Selfsat-Direct-TV/blob/main/Selfsat%20Direct%20TV%20Logo%20Gallery/SDTVREALITY.jpg?raw=true",Selfsat Reality
+#EXTINF:-1  group-title="Variety" tvg-id="99991364" tvg-chno="626" tvg-logo="https://github.com/astroifc2010/Selfsat-Direct-TV/blob/main/Selfsat%20Direct%20TV%20Logo%20Gallery/SDTVREALITY.jpg?raw=true",Selfsat Reality
 https://dbrb49pjoymg4.cloudfront.net/10001/99991364/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991364
 
 #EXTINF:-1  group-title="Variety" tvg-id="astro524" tvg-chno="627" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6b/HITS_Now_logo.svg/revision/latest?cb=20240711133443",Hits Now
@@ -880,10 +880,10 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5110/default_primary.mpd
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/animax/index.m3u8
 
-#EXTINF:-1  group-title="Variety" tvg-id="XUMO_9995117" tvg-chno="629" tvg-logo="https://github.com/astroifc2010/Selfsat-Direct-TV/blob/main/Selfsat%20Direct%20TV%20Logo%20Gallery/SDTVFOOD.jpg?raw=true",Selfsat Food
+#EXTINF:-1  group-title="Variety" tvg-id="9995117" tvg-chno="629" tvg-logo="https://github.com/astroifc2010/Selfsat-Direct-TV/blob/main/Selfsat%20Direct%20TV%20Logo%20Gallery/SDTVFOOD.jpg?raw=true",Selfsat Food
 https://dbrb49pjoymg4.cloudfront.net/10001/9995117/hls/master.m3u8?ads.xumo_channelId=9995117
 
-#EXTINF:-1  group-title="Variety" tvg-id="278efae7ac6e1c05" tvg-chno="631" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/dd/Travelxp-01.svg/revision/latest?cb=20200102195935",TravelXP
+#EXTINF:-1  group-title="Variety" tvg-id="Local.Programming.Dummy.us" tvg-chno="631" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/dd/Travelxp-01.svg/revision/latest?cb=20200102195935",TravelXP
 https://travelxp-travelxp-5-eu.xiaomi.wurl.tv/playlist.m3u8
 
 #EXTINF:-1  group-title="Variety" tvg-id="crema.tv.us" tvg-chno="632" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1701422037_tvchannels_v1.jpg",Crema TV
@@ -891,7 +891,7 @@ https://travelxp-travelxp-5-eu.xiaomi.wurl.tv/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-flashcon-digdayahd-1.dens.tv/h/h202/index.m3u8
 
-#EXTINF:-1  group-title="Variety" tvg-id="smarthealthygreenliving" tvg-chno="633" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/SHGL/200x400_Logo.png",Smart Healthy Green Living
+#EXTINF:-1  group-title="Variety" tvg-id="Smart.Healthy.Green.Living.us" tvg-chno="633" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/SHGL/200x400_Logo.png",Smart Healthy Green Living
 https://amg16109-amg16109c1-rlaxx-us-7037.playouts.now.amagi.tv/playlist/amg16109-shglivingnetwork-smarthealthygreenliving-rlaxxus/playlist.m3u8
 
 #EXTINF:-1  group-title="Variety" tvg-id="astro369" tvg-chno="634" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/37/C%26I_logo.svg/revision/latest?cb=20190613183256",Crime & Investigation
@@ -900,13 +900,13 @@ https://amg16109-amg16109c1-rlaxx-us-7037.playouts.now.amagi.tv/playlist/amg1610
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/2111/default_primary.mpd
 
-#EXTINF:-1  group-title="Variety" tvg-id="XUMO_99991384" tvg-chno="635" tvg-logo="https://github.com/astroifc2010/Selfsat-Direct-TV/blob/main/Selfsat%20Direct%20TV%20Logo%20Gallery/SDTVC.jpg?raw=true",Selfsat Crime
+#EXTINF:-1  group-title="Variety" tvg-id="99991384" tvg-chno="635" tvg-logo="https://github.com/astroifc2010/Selfsat-Direct-TV/blob/main/Selfsat%20Direct%20TV%20Logo%20Gallery/SDTVC.jpg?raw=true",Selfsat Crime
 https://dbrb49pjoymg4.cloudfront.net/10001/99991384/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991384
 
-#EXTINF:-1  group-title="Variety" tvg-id="XUMO_99991111" tvg-chno="636" tvg-logo="https://github.com/astroifc2010/Selfsat-Direct-TV/blob/main/Selfsat%20Direct%20TV%20Logo%20Gallery/SDTVTL.jpg?raw=true",Selfsat Travel & Lifestyle
+#EXTINF:-1  group-title="Variety" tvg-id="99991111" tvg-chno="636" tvg-logo="https://github.com/astroifc2010/Selfsat-Direct-TV/blob/main/Selfsat%20Direct%20TV%20Logo%20Gallery/SDTVTL.jpg?raw=true",Selfsat Travel & Lifestyle
 https://dbrb49pjoymg4.cloudfront.net/10001/99991111/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991111
 
-#EXTINF:-1  group-title="Variety" tvg-id="XUMO_99991105" tvg-chno="637" tvg-logo="https://github.com/astroifc2010/Selfsat-Direct-TV/blob/main/Selfsat%20Direct%20TV%20Logo%20Gallery/SDTVCOMEDY.jpg?raw=true",Selfsat Comedy
+#EXTINF:-1  group-title="Variety" tvg-id="99991105" tvg-chno="637" tvg-logo="https://github.com/astroifc2010/Selfsat-Direct-TV/blob/main/Selfsat%20Direct%20TV%20Logo%20Gallery/SDTVCOMEDY.jpg?raw=true",Selfsat Comedy
 https://dbrb49pjoymg4.cloudfront.net/10001/99991105/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991105
 
 
@@ -984,7 +984,7 @@ https://dsgtq5sngxkde.cloudfront.net/thrill/index.m3u8
 #EXTINF:-1  group-title="Movies" tvg-id="plex.tv.Miramax.Movie.Channel.plex" tvg-chno="665" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5f/Miramax_2022.svg/revision/latest?cb=20221029144725",Miramax Movie Channel
 https://linear-798.frequency.stream/mt/plex/798/hls/master/playlist_1920x1080.m3u8
 
-#EXTINF:-1  group-title="Movies" tvg-id="Action Hollywood Movies" tvg-chno="666" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/AMH400x200.png",Action Hollywood Movies
+#EXTINF:-1  group-title="Movies" tvg-id="ActionHollywodMovies.hk" tvg-chno="666" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/AMH400x200.png",Action Hollywood Movies
 https://amg01076-amg01076c4-mytvsuper-apac-7830.playouts.now.amagi.tv/playlist/amg01076-lightning-actionhollywood-mytvsuperapac/playlist.m3u8
 
 #EXTINF:-1  group-title="Movies" tvg-id="WedotvMovies.my" tvg-chno="667" tvg-logo="https://cdn.broadbandtvnews.com/wp-content/uploads/2022/05/14110049/WEDO_MOVIES_ROUND_RED.png",WeDoTV Movies
@@ -994,22 +994,22 @@ https://amg00735-amg00735c46-astrosooka-singapore-7044.playouts.now.amagi.tv/pla
 
 #################################################################Sports#################################################################
 
-#EXTINF:-1  group-title="Sports" tvg-id="LN_CC63F1D9-7CF2-41EB-B97D-984C1320E32B" tvg-chno="701" tvg-logo="https://media.unreel.me/prod/freelivesports/logo/093d2e50-386f-4b8b-bc9e-d6ed59b9c5bc",Sports Illustrated TV
+#EXTINF:-1  group-title="Sports" tvg-id="99951601" tvg-chno="701" tvg-logo="https://media.unreel.me/prod/freelivesports/logo/093d2e50-386f-4b8b-bc9e-d6ed59b9c5bc",Sports Illustrated TV
 https://s11host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config14/dist/localnow/235/hls/master/playlist.m3u8?ads.cdnhost=s11host3.localnow.api.cms.amdvids.com&ads.playbackid=CC63F1D9-7CF2-41EB-B97D-984C1320E32B&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=CC63F1D9-7CF2-41EB-B97D-984C1320E32B&ads.n4=content_name&ads.v4=Sports%20Illustrated%20TV&ads.n21=content_custom_3_param&ads.v21=channel&ads.n22=w&ads.v22=1920&ads.n23=device_model&ads.v23=&ads.n24=device_type&ads.v24=&ads.n25=ifa_type&ads.v25=&ads.n26=dnt&ads.v26=&ads.n27=content_custom_2_param&ads.v27=AMDB013682&ads.n28=channel_language&ads.v28=en&ads.n29=h&ads.v29=1080&ads.n30=app_store_url&ads.v30=&ads.n31=content_livestream&ads.v31=1&ads.n32=channel_brand_id&ads.v32=AMDB013682&ads.n33=device_make&ads.v33=&ads.n34=app_name&ads.v34=&ads.n35=content_producer_name&ads.v35=Navio%20Networks%20INC&ads.n36=channel_title&ads.v36=Sports%20Illustrated%20TV&ads.n37=gpp&ads.v37=&ads.n38=channel_id&ads.v38=CC63F1D9-7CF2-41EB-B97D-984C1320E32B&ads.n39=channel_corp&ads.v39=Navio%20Networks%20INC&ads.n40=us_privacy&ads.v40=1NYY&ads.n41=content_custom_1_param&ads.v41=CC63F1D9-7CF2-41EB-B97D-984C1320E32B&ads.n42=channel_ext_id&ads.v42=&ads.n43=content_provider&ads.v43=sports-illustrated&ads.n44=url&ads.v44=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n45=network_name&ads.v45=sports-illustrated&ads.n46=gpp_sid&ads.v46=&ads.n47=ua&ads.v47=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n48=content_type&ads.v48=channel&ads.n49=ip&ads.v49=187.14.239.54&ads.n50=channel_rating&ads.v50=TV-PG&ads.n51=pos&ads.v51=midroll&ads.n52=channel_name&ads.v52=Sports%20Illustrated%20TV&ads.n53=channel_genre&ads.v53=Sports&ads.n54=channel_company_id&ads.v54=AMDP500508&ads.n55=did&ads.v55=&ads.n56=app_bundle&ads.v56=&ads.n57=app_version&ads.v57=0.0.0&ads.n58=cust_devicename&ads.v58=desktop_web
 
-#EXTINF:-1  group-title="Sports" tvg-id="7c634c9c84885b47" tvg-chno="702" tvg-logo="https://media.unreel.me/prod/freelivesports/logo/e4a95fb2-4cea-449c-9bf6-2ce0c7fea80e",FLSTV
+#EXTINF:-1  group-title="Sports" tvg-id="Local.Programming.Dummy.us" tvg-chno="702" tvg-logo="https://media.unreel.me/prod/freelivesports/logo/e4a95fb2-4cea-449c-9bf6-2ce0c7fea80e",FLSTV
 https://amg26268-amg26268c27-amgplt0201.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg26268-amg26268c27-amgplt0201/playlist.m3u8
 
 #EXTINF:-1  group-title="Sports" tvg-id="Local.Programming.Dummy.us" tvg-chno="703" tvg-logo="https://i.imgur.com/6dvf4Bi.jpeg",EdgeSports
 http://136.239.158.18:6610/001/2/ch00000090990000001406/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BrD3MimqPOP6OVIBIcXmXdDytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001926&contentid=ch00000000000000001926&videoid=ch00000090990000001406&recommendtype=0&userid=1198953858973&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=KQCW8SZJ4IXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
-#EXTINF:-1  group-title="Sports" tvg-id="2a5146f2d303a0e4" tvg-chno="704" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/unbeaten/lg/Unbeaten_logo.png",Unbeaten TV
+#EXTINF:-1  group-title="Sports" tvg-id="Local.Programming.Dummy.us" tvg-chno="704" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/unbeaten/lg/Unbeaten_logo.png",Unbeaten TV
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00721-inverleigh-unbeaten-xiaomi/playlist.m3u8
 
-#EXTINF:-1  group-title="Sports" tvg-id="a6452540ca45a8f6" tvg-chno="706" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/35/TNA-logo-June-2024-v2.png/revision/latest?cb=20241121201428",Selfsat TNA
+#EXTINF:-1  group-title="Sports" tvg-id="Local.Programming.Dummy.us" tvg-chno="706" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/35/TNA-logo-June-2024-v2.png/revision/latest?cb=20241121201428",Selfsat TNA
 https://amg00966-amg00966c1-freelivesports-emea-7712.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00966-anthem-tnawrestling-freelivesportsemea/playlist.m3u8
 
-#EXTINF:-1  group-title="Sports" tvg-id="9cc0ef5e781287e9" tvg-chno="707" tvg-logo="http://img.platform.wurl.dev/channel/2295/lg/6fda4e/LG-Logo-PNG-100x100_v2.png",GameON
+#EXTINF:-1  group-title="Sports" tvg-id="Local.Programming.Dummy.us" tvg-chno="707" tvg-logo="http://img.platform.wurl.dev/channel/2295/lg/6fda4e/LG-Logo-PNG-100x100_v2.png",GameON
 https://b8634fe3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctc2dfR2FtZU9OSW50ZXJuYXRpb25hbF9ITFM/playlist.m3u8
 
 #EXTINF:-1  group-title="Sports" tvg-id="astro235" tvg-chno="708" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/ff/Astro_Arena_%28Oct_2024%29.png/revision/latest?cb=20241121182235",Astro Arena
@@ -1168,31 +1168,31 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RED_FMAAC
 #EXTINF:-1  group-title="Radio" tvg-id="Selangor FM.rtm" tvg-chno="816" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bb/Selangor_FM_2021.png/revision/latest?cb=20211114001119",Selangor FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/SELANGOR_FMAAC
 
-#EXTINF:-1  group-title="Radio" tvg-id="201.ManaTV" tvg-chno="817" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Hot_FM_logo_%282021%29.svg/revision/latest?cb=20240630020739",Hot FM
+#EXTINF:-1  group-title="Radio" tvg-id="24.7.Dummy.us" tvg-chno="817" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Hot_FM_logo_%282021%29.svg/revision/latest?cb=20240630020739",Hot FM
 https://stream.rcs.revma.com/drakdf8mtd3vv
 
-#EXTINF:-1  group-title="Radio" tvg-id="202.ManaTV" tvg-chno="818" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7b/Fly_FM_logo_%282021%29.svg/revision/latest?cb=20240721043233",Fly FM
+#EXTINF:-1  group-title="Radio" tvg-id="24.7.Dummy.us" tvg-chno="818" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7b/Fly_FM_logo_%282021%29.svg/revision/latest?cb=20240721043233",Fly FM
 https://stream.rcs.revma.com/q17aka9mtd3vv
 
-#EXTINF:-1  group-title="Radio" tvg-id="210.ManaTV" tvg-chno="819" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ac/Eight_FM_%282025%29.svg/revision/latest?cb=20251104152308",Eight WuXian
+#EXTINF:-1  group-title="Radio" tvg-id="24.7.Dummy.us" tvg-chno="819" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ac/Eight_FM_%282025%29.svg/revision/latest?cb=20251104152308",Eight WuXian
 https://stream.rcs.revma.com/qp0xrd9mtd3vv
 
-#EXTINF:-1  group-title="Radio" tvg-id="203.ManaTV" tvg-chno="820" radio="true" tvg-logo="https://cdn.starmediagroup.my/wp-content/uploads/2015/04/04191241/Suria-Logo-01.jpg",Suria FM
+#EXTINF:-1  group-title="Radio" tvg-id="24.7.Dummy.us" tvg-chno="820" radio="true" tvg-logo="https://cdn.starmediagroup.my/wp-content/uploads/2015/04/04191241/Suria-Logo-01.jpg",Suria FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FMAAC
 
-#EXTINF:-1  group-title="Radio" tvg-id="209.ManaTV" tvg-chno="821" radio="true" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGwwzCd1KdqY3vwO-SZ_sDVyFQ5qYp_JYa8A&s",988 FM
+#EXTINF:-1  group-title="Radio" tvg-id="24.7.Dummy.us" tvg-chno="821" radio="true" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGwwzCd1KdqY3vwO-SZ_sDVyFQ5qYp_JYa8A&s",988 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/988_FMAAC
 
 #EXTINF:-1  group-title="Radio" tvg-id="24.7.Dummy.us" tvg-chno="822" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/04/Radio_Masti_24x7.png/revision/latest?cb=20221013033457",Radio Mastii 24x7
 https://d1xx1qndjrmnw2.cloudfront.net/radiosgmasti.m3u8
 
-#EXTINF:-1  group-title="Radio" tvg-id="211.ManaTV" tvg-chno="823" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/ca/Kool_FM_%282025%29.svg/revision/latest?cb=20251104052647",Kool FM
+#EXTINF:-1  group-title="Radio" tvg-id="24.7.Dummy.us" tvg-chno="823" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/ca/Kool_FM_%282025%29.svg/revision/latest?cb=20251104052647",Kool FM
 https://stream.rcs.revma.com/3930238mtd3vv
 
-#EXTINF:-1  group-title="Radio" tvg-id="206.ManaTV" tvg-chno="824" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/99/Molek_FM.svg/revision/latest?cb=20220103100925",Molek FM
+#EXTINF:-1  group-title="Radio" tvg-id="24.7.Dummy.us" tvg-chno="824" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/99/Molek_FM.svg/revision/latest?cb=20220103100925",Molek FM
 https://stream.rcs.revma.com/z56xa78mtd3vv
 
-#EXTINF:-1  group-title="Radio" tvg-id="208.ManaTV" tvg-chno="825" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/af/IKIM_FM_2024.png/revision/latest?cb=20240208022639",Ikim FM
+#EXTINF:-1  group-title="Radio" tvg-id="24.7.Dummy.us" tvg-chno="825" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/af/IKIM_FM_2024.png/revision/latest?cb=20240208022639",Ikim FM
 https://stream.rcs.revma.com/kz3pdu9wz2nwv
 
 #EXTINF:-1  group-title="Radio" tvg-id="24.7.Dummy.us" tvg-chno="826" radio="true" tvg-logo="https://static.wikia.nocookie.net/youtube/images/c/c2/BFM_89.9_Malaysia_Logo.webp/revision/latest?cb=20240927042040",BFM 89.9
@@ -1201,7 +1201,7 @@ https://d2nva529xxo1me.cloudfront.net/stream
 #EXTINF:-1  group-title="Radio" tvg-id="24.7.Dummy.us" tvg-chno="827" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2c/BBC_World_Service_2022_%28Boxed%29.svg/revision/latest?cb=20220425141420",BBC World Service
 https://stream.live.vc.bbcmedia.co.uk/bbc_world_service
 
-#EXTINF:-1  group-title="Radio" tvg-id="204.ManaTV" tvg-chno="828" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/RAKITA.png/revision/latest?cb=20221013034327",Rakita FM
+#EXTINF:-1  group-title="Radio" tvg-id="24.7.Dummy.us" tvg-chno="828" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/RAKITA.png/revision/latest?cb=20221013034327",Rakita FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/RAKITAAAC
 
 #EXTINF:-1  group-title="Radio" tvg-id="astro14" tvg-chno="829" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/67/ERA_logo_%282018%29.svg/revision/latest?cb=20240711074150",Era FM
@@ -1213,7 +1213,7 @@ https://stream.rcs.revma.com/hc3unrtbv4uvv
 #EXTINF:-1  group-title="Radio" tvg-id="astro17" tvg-chno="831" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6b/36F0B1AB-15B2-4D5C-ACBB-53D509F09529.jpeg/revision/latest?cb=20190529204834",Hitz FM
 https://stream.rcs.revma.com/488kt4sbv4uvv
 
-#EXTINF:-1  group-title="Radio" tvg-id="0.ManaTV" tvg-chno="832" radio="true" tvg-logo="https://travel-fm.com/travel-fm-logo-20260729.png",Travel FM
+#EXTINF:-1  group-title="Radio" tvg-id="24.7.Dummy.us" tvg-chno="832" radio="true" tvg-logo="https://travel-fm.com/travel-fm-logo-20260729.png",Travel FM
 https://radio.travel-fm.com/live
 
 #EXTINF:-1  group-title="Radio" tvg-id="24.7.Dummy.us" tvg-chno="833" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/RadioBorneo1.png",Radio Gema Borneo
@@ -1254,3 +1254,18 @@ https://d161b1o6wfc5a3.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 
 #EXTINF:-1  group-title="Foreign" tvg-id="Local.Programming.Dummy.us" tvg-chno="909" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/tv5ch.png",TV5Monde Chefs
 https://d17g2p9a7he1mu.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4dzadk8a25ad/tv5ch.m3u8
+
+
+###############################################################Others##################################################################
+
+#EXTINF:-1  group-title="Others" tvg-id="Local.Programming.Dummy.us" tvg-chno="987" tvg-logo="",SDTV01
+https://d38d8jwr5u7ckx.cloudfront.net/v1/master/2235ea0b65a152869ea53a8429808cfe476767a6/test-xumo-linear-main-hlsv3-ams/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951601&ads.xumo_streamId=99951601&ads.channelId=99951601&ads.asnw=&ads.caid=MinuteMediaSITV&ads.csid=xumo_web_MinuteMediaSITV_ssai&ads._fw_coppa=0&ads.xumo_contentId=4542&ads.xumo_contentName=MinuteMediaSITV&ads.xumo_providerId=4542&ads.xumo_providerName=MinuteMediaSITV&ads.channelName=MinuteMediaSITV&ads._fw_ifa_type=&ads._fw_did=60599b42-cff0-4a13-879e-c3f392be181d&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+
+#EXTINF:-1  group-title="Others" tvg-id="Local.Programming.Dummy.us" tvg-chno="988" tvg-logo="",SDTV02
+https://dbrb49pjoymg4.cloudfront.net/10001/99951358/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951358&ads.xumo_streamId=99951358&ads.channelId=99951358&ads.channelName=CuriosityIncCuriosityNow&ads.caid=CuriosityIncCuriosityNow&ads.csid=xumo_web_CuriosityIncCuriosityNow_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4122&ads.xumo_contentName=CuriosityIncCuriosityNow&ads.xumo_providerId=4122&ads.xumo_providerName=CuriosityIncCuriosityNow&ads.asnw=&ads.xumo_channelName=CuriosityIncCuriosityNow&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=8090c62c-25b1-49e0-b749-90294978ccb9&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+
+#EXTINF:-1  group-title="Others" tvg-id="Local.Programming.Dummy.us" tvg-chno="989" tvg-logo="",SDTV03
+
+
+#EXTINF:-1  group-title="Others" tvg-id="Local.Programming.Dummy.us" tvg-chno="990" tvg-logo="",SDTV04
+
