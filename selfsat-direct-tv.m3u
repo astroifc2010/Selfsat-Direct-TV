@@ -185,10 +185,10 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/2406/default_primary.mpd
 https://linearjitp-playback.astro.com.my/dash-wv/linear/1001/default_primary.mpd
 
 #EXTINF:-1  group-title="Oriental" tvg-id="KIXCjk.hk" tvg-chno="203" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/26/KIX.png/revision/latest?cb=20241107194642",Kix
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://dsgtq5sngxkde.cloudfront.net/kix/index.m3u8
+#KODIPROP:inputstream.adaptive.license_key=3b4a44c5ef3217c55a357ad976d328b2:f3355e5a30722e631031b851642c27f1
+https://php.946985.filegear-sg.me/mytv265.php?id=CKIX
 
 #EXTINF:-1  group-title="Oriental" tvg-id="astro172" tvg-chno="204" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a6/Astro_AOD_%28Nov_2024%29.png/revision/latest?cb=20241121180737",Astro AOD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -260,7 +260,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5016/default_primary.mpd
 https://cdn.qd.je/163189/wxxwt
 
 #EXTINF:-1  group-title="Oriental" tvg-id="Local.Programming.Dummy.us" tvg-chno="216" tvg-logo="https://iptv.yang-1989.xyz/logo/TVB%20Drama.webp",TVB Drama
-https://cdn.qd.je/163189/tvbd
+https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8
 
 #EXTINF:-1  group-title="Oriental" tvg-id="Local.Programming.Dummy.us" tvg-chno="217" tvg-logo="https://iptv.yang-1989.xyz/logo/TVB%20功夫台.webp",Asian Action Channel
 https://cdn.qd.je/163189/yzwx
@@ -755,6 +755,9 @@ https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5067/default_primary.mpd
 
+#EXTINF:-1  group-title="Kids" tvg-id="astro465" tvg-chno="563" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Moonbug.svg/revision/latest?cb=20231004100400",Da Vinci
+https://freem3u.xyz/api/live/play.m3u8?vid=214
+
 
 #################################################################Variety################################################################
 
@@ -976,10 +979,10 @@ https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlis
 https://amg01076-amg01076c11-mytvsuper-apac-7916.playouts.now.amagi.tv/playlist/amg01076-lightning-rialtorcm-mytvsuperapac/playlist.m3u8
 
 #EXTINF:-1  group-title="Movies" tvg-id="Thrill.hk" tvg-chno="664" tvg-logo="https://i.imgur.com/Y282owj.png",Thrill
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://dsgtq5sngxkde.cloudfront.net/thrill/index.m3u8
+#KODIPROP:inputstream.adaptive.license_key=b22355363ab2b09a6def54be0c89b9f2:4b196c2bf24b37e82a81031246de6efe
+https://php.946985.filegear-sg.me/mytv265.php?id=CTHR
 
 #EXTINF:-1  group-title="Movies" tvg-id="plex.tv.Miramax.Movie.Channel.plex" tvg-chno="665" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5f/Miramax_2022.svg/revision/latest?cb=20221029144725",Miramax Movie Channel
 https://linear-798.frequency.stream/mt/plex/798/hls/master/playlist_1920x1080.m3u8
@@ -1098,18 +1101,10 @@ https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 https://tglmp02.akamaized.net/out/v1/1063ebb215c14312ba9d4e415ac706d2/manifest.mpd
 
 #EXTINF:-1  group-title="Sports" tvg-id="astro236" tvg-chno="728" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/A0C43E09-6105-4CD5-9F44-390B57BCA1A5/0-16x9.png?width=530",BeIN Sports 1
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=4c4b013320654277a19df8f14b80b6c5:4751e8a9d798c2a1e1c581f179771f48
-https://shtvgo-prod.gcdn.co/bpk-tv/BeINSportsHD/output/manifest.mpd
+https://caonima.898757.xyz/l/c3Lchd4lk8rfEilo4kdbJy3wohNratj_xoGYD85ror6AOja095YnxbVSFEKVh85a/index.m3u8
 
 #EXTINF:-1  group-title="Sports" tvg-id="astro466" tvg-chno="729" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/B6AE264E-3B1A-4E37-B9A2-43D912FC89D7/0-16x9.png?width=530",BeIN Sports 2
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=9e9a4d58a8bb48019ec1589df652dd2b:8b1ba8fdf2c1a141322cd18564973bd4
-https://shtvgo-prod.gcdn.co/bpk-tv/beINSportsHD2/output/manifest.mpd
+http://caonima.898757.xyz/l/HNulvlVbN6bxTuKmfT6fLVz7Copek1vcZ0xgw22S5_O_qY__oFVBtMDBCt8bjR3Q/index.m3u8
 
 #EXTINF:-1  group-title="Sports" tvg-id="astro313" tvg-chno="730" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/03E8ED19-B3A5-44F1-9176-4EC1FD68B0A1/0-16x9.png?width=530",BeIN Sports 3
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1262,10 +1257,13 @@ https://d17g2p9a7he1mu.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://d38d8jwr5u7ckx.cloudfront.net/v1/master/2235ea0b65a152869ea53a8429808cfe476767a6/test-xumo-linear-main-hlsv3-ams/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951601&ads.xumo_streamId=99951601&ads.channelId=99951601&ads.asnw=&ads.caid=MinuteMediaSITV&ads.csid=xumo_web_MinuteMediaSITV_ssai&ads._fw_coppa=0&ads.xumo_contentId=4542&ads.xumo_contentName=MinuteMediaSITV&ads.xumo_providerId=4542&ads.xumo_providerName=MinuteMediaSITV&ads.channelName=MinuteMediaSITV&ads._fw_ifa_type=&ads._fw_did=60599b42-cff0-4a13-879e-c3f392be181d&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 
 #EXTINF:-1  group-title="Others" tvg-id="Local.Programming.Dummy.us" tvg-chno="988" tvg-logo="",SDTV02
-https://dbrb49pjoymg4.cloudfront.net/10001/99951358/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951358&ads.xumo_streamId=99951358&ads.channelId=99951358&ads.channelName=CuriosityIncCuriosityNow&ads.caid=CuriosityIncCuriosityNow&ads.csid=xumo_web_CuriosityIncCuriosityNow_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4122&ads.xumo_contentName=CuriosityIncCuriosityNow&ads.xumo_providerId=4122&ads.xumo_providerName=CuriosityIncCuriosityNow&ads.asnw=&ads.xumo_channelName=CuriosityIncCuriosityNow&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=8090c62c-25b1-49e0-b749-90294978ccb9&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+
 
 #EXTINF:-1  group-title="Others" tvg-id="Local.Programming.Dummy.us" tvg-chno="989" tvg-logo="",SDTV03
 
 
 #EXTINF:-1  group-title="Others" tvg-id="Local.Programming.Dummy.us" tvg-chno="990" tvg-logo="",SDTV04
+
+
+#EXTINF:-1  group-title="Others" tvg-id="Local.Programming.Dummy.us" tvg-chno="991" tvg-logo="",SDTV05
 
