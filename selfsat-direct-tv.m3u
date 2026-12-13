@@ -107,19 +107,19 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 #EXTINF:-1  group-title="FTA/Local" tvg-id="Lotus.Macau.ph" tvg-chno="130" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/42/LotusTV_logo.jpg/revision/latest?cb=20101105105642",Lotus Macau
 http://136.239.159.20:6610/001/2/ch00000090990000001196/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BrUraXHxRLZkchi69sJ%2B10xytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001400&contentid=ch00000000000000001400&videoid=ch00000090990000001196&recommendtype=0&userid=1065444060343&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=9JQRNS5OZKWXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
-#EXTINF:-1  group-title="FTA/Local" tvg-id="Local.Programming.Dummy.us" tvg-chno="131" tvg-logo="",Selfsat Movies
+#EXTINF:-1  group-title="FTA/Local" tvg-id="Local.Programming.Dummy.us" tvg-chno="131" tvg-logo="https://i.ibb.co/rGPjLxpL/SDTVMOVIES.png",Selfsat Movies
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_11/dash.mpd
 
-#EXTINF:-1  group-title="FTA/Local" tvg-id="Local.Programming.Dummy.us" tvg-chno="132" tvg-logo="",Selfsat Local
+#EXTINF:-1  group-title="FTA/Local" tvg-id="Local.Programming.Dummy.us" tvg-chno="132" tvg-logo="https://i.ibb.co/7Jc0spTS/SDTVLOCAL.png",Selfsat Local
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_9/dash.mpd
 
-#EXTINF:-1  group-title="FTA/Local" tvg-id="Local.Programming.Dummy.us" tvg-chno="133" tvg-logo="",Selfsat Asian
+#EXTINF:-1  group-title="FTA/Local" tvg-id="Local.Programming.Dummy.us" tvg-chno="133" tvg-logo="https://i.ibb.co/d0hs6XGM/SDTVASIAN.png",Selfsat Asian
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_8/dash.mpd
 
-#EXTINF:-1  group-title="FTA/Local" tvg-id="Local.Programming.Dummy.us" tvg-chno="134" tvg-logo="",Selfsat Lifestyle
+#EXTINF:-1  group-title="FTA/Local" tvg-id="Local.Programming.Dummy.us" tvg-chno="134" tvg-logo="https://i.ibb.co/d0pk4GPk/SDTVLIFESTYLE.png",Selfsat Lifestyle
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_10/dash.mpd
 
@@ -683,7 +683,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5071/default_primary.mpd
 #EXTINF:-1  group-title="Knowledge" tvg-id="EnglishClubTV.sk" tvg-chno="513" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/af/English_Club_TV.svg/revision/latest?cb=20200101202615",English Club TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 
-#EXTINF:-1  group-title="Knowledge" tvg-id="99951218" tvg-chno="514" tvg-logo="",Selfsat Nature & Wildlife
+#EXTINF:-1  group-title="Knowledge" tvg-id="99951218" tvg-chno="514" tvg-logo="https://i.ibb.co/xSRrb3yP/SDTVNATUREW.png",Selfsat Nature & Wildlife
 https://dbrb49pjoymg4.cloudfront.net/10001/99951218/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951218
 
 #EXTINF:-1  group-title="Knowledge" tvg-id="PULSEDocumentaries.hk" tvg-chno="515" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/lightning/WildStuff/Wild_Stuff_LG_Artworks/Wild%20Stuff_400x200.png",Wild Stuff
@@ -722,7 +722,7 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://d1sq2slp9afh7o.cloudfront.net/smil:jr/playlist.m3u8
 
-#EXTINF:-1  group-title="Kids" tvg-id="99991107" tvg-chno="556" tvg-logo="",Selfsat Kids
+#EXTINF:-1  group-title="Kids" tvg-id="99991107" tvg-chno="556" tvg-logo="https://i.ibb.co/zwGDxjN/SDTVKIDS.png",Selfsat Kids
 https://dbrb49pjoymg4.cloudfront.net/10001/99991107/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991107
 
 #EXTINF:-1  group-title="Kids" tvg-id="astro371" tvg-chno="557" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/51/Cartoon_Network_2010_2.svg/revision/latest?cb=20220629135653",Cartoon Network
@@ -783,10 +783,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/500/default_primary.mpd
 https://linearjitp-playback.astro.com.my/dash-wv/linear/606/default_primary.mpd
 
 #EXTINF:-1  group-title="Variety" tvg-id="473" tvg-chno="605" tvg-logo="https://cdn.prod.website-files.com/67ad5259c6e804a40b4bae5b/67ad5259c6e804a40b4baf29_ENT_LOGO_GOLD_NoShadow.webp",ROCK Entertainment
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://dsgtq5sngxkde.cloudfront.net/rockent/index.m3u8
+
 
 #EXTINF:-1  group-title="Variety" tvg-id="TRACEUrban.hk" tvg-chno="606" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/01/Trace_Urban_2022.svg/revision/latest?cb=20221111193717",Trace Urban
 https://amg01131-amg01131c1-mytvsuper-apac-7990.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-mytvsuperapac/playlist.m3u8
@@ -865,7 +862,7 @@ https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/maste
 #EXTINF:-1  group-title="Variety" tvg-id="plex.tv.Qello.Concerts.plex" tvg-chno="625" tvg-logo="https://image.xumo.com/v1/channels/channel/99984095/400x200.png?type=white_cropped",Qello Concerts By Stingray
 https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
 
-#EXTINF:-1  group-title="Variety" tvg-id="99991364" tvg-chno="626" tvg-logo="",Selfsat Reality
+#EXTINF:-1  group-title="Variety" tvg-id="99991364" tvg-chno="626" tvg-logo="https://i.ibb.co/zhpJf4zM/SDTVREALITY.png",Selfsat Reality
 https://dbrb49pjoymg4.cloudfront.net/10001/99991364/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991364
 
 #EXTINF:-1  group-title="Variety" tvg-id="astro524" tvg-chno="627" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6b/HITS_Now_logo.svg/revision/latest?cb=20240711133443",Hits Now
@@ -875,13 +872,9 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99991364/hls/master.m3u8?includeAsset
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5110/default_primary.mpd
 
 #EXTINF:-1  group-title="Variety" tvg-id="472" tvg-chno="628" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/32/36BB0572-D313-4716-816C-042AA4D6B842.png/revision/latest?cb=20230226180856",Animax
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6344a8272809245e3fa9d926099528c3:93b6c4ff420c6864a6294f6d223d9b2c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://dsgtq5sngxkde.cloudfront.net/animax/index.m3u8
 
-#EXTINF:-1  group-title="Variety" tvg-id="9995117" tvg-chno="629" tvg-logo="",Selfsat Food
+
+#EXTINF:-1  group-title="Variety" tvg-id="9995117" tvg-chno="629" tvg-logo="https://i.ibb.co/nNgXrvmM/SDTVFOOD.png",Selfsat Food
 https://dbrb49pjoymg4.cloudfront.net/10001/9995117/hls/master.m3u8?ads.xumo_channelId=9995117
 
 #EXTINF:-1  group-title="Variety" tvg-id="Local.Programming.Dummy.us" tvg-chno="631" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/dd/Travelxp-01.svg/revision/latest?cb=20200102195935",TravelXP
@@ -901,13 +894,13 @@ https://amg16109-amg16109c1-rlaxx-us-7037.playouts.now.amagi.tv/playlist/amg1610
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/2111/default_primary.mpd
 
-#EXTINF:-1  group-title="Variety" tvg-id="99991384" tvg-chno="635" tvg-logo="",Selfsat Crime
+#EXTINF:-1  group-title="Variety" tvg-id="99991384" tvg-chno="635" tvg-logo="https://i.ibb.co/Ngk1SC3G/SDTVC.png",Selfsat Crime
 https://dbrb49pjoymg4.cloudfront.net/10001/99991384/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991384
 
-#EXTINF:-1  group-title="Variety" tvg-id="99991111" tvg-chno="636" tvg-logo="",Selfsat Travel & Lifestyle
+#EXTINF:-1  group-title="Variety" tvg-id="99991111" tvg-chno="636" tvg-logo="https://i.ibb.co/4nMFMpVz/SDTVTL.png",Selfsat Travel & Lifestyle
 https://dbrb49pjoymg4.cloudfront.net/10001/99991111/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991111
 
-#EXTINF:-1  group-title="Variety" tvg-id="99991105" tvg-chno="637" tvg-logo="",Selfsat Comedy
+#EXTINF:-1  group-title="Variety" tvg-id="99991105" tvg-chno="637" tvg-logo="https://i.ibb.co/m5Vp59Yx/SDTVCOMEDY.png",Selfsat Comedy
 https://dbrb49pjoymg4.cloudfront.net/10001/99991105/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991105
 
 
@@ -1007,7 +1000,7 @@ http://136.239.158.18:6610/001/2/ch00000090990000001406/manifest.mpd?AuthInfo=v8
 #EXTINF:-1  group-title="Sports" tvg-id="Local.Programming.Dummy.us" tvg-chno="704" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/unbeaten/lg/Unbeaten_logo.png",Unbeaten TV
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00721-inverleigh-unbeaten-xiaomi/playlist.m3u8
 
-#EXTINF:-1  group-title="Sports" tvg-id="Local.Programming.Dummy.us" tvg-chno="706" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/35/TNA-logo-June-2024-v2.png/revision/latest?cb=20241121201428",Selfsat TNA
+#EXTINF:-1  group-title="Sports" tvg-id="Local.Programming.Dummy.us" tvg-chno="706" tvg-logo="https://i.ibb.co/Swg6WV0L/SDTVTNA.png",Selfsat TNA
 https://amg00966-amg00966c1-freelivesports-emea-7712.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00966-anthem-tnawrestling-freelivesportsemea/playlist.m3u8
 
 #EXTINF:-1  group-title="Sports" tvg-id="Local.Programming.Dummy.us" tvg-chno="707" tvg-logo="http://img.platform.wurl.dev/channel/2295/lg/6fda4e/LG-Logo-PNG-100x100_v2.png",GameON
@@ -1058,7 +1051,7 @@ https://shtvgo-prod.gcdn.co/bpk-tv/SPOTVNEW/output/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=a3fab992070540f69551d9497a1499ab:6c48e33896b10978099f81ca0b454aff
 https://shtvgo-prod.gcdn.co/bpk-tv/SPOTV2NEW/output/manifest.mpd
 
-#EXTINF:-1  group-title="Sports" tvg-id="MotoGP" tvg-chno="718" tvg-logo="",Selfsat MotoGP
+#EXTINF:-1  group-title="Sports" tvg-id="MotoGP" tvg-chno="718" tvg-logo="https://i.ibb.co/4Z1ZY2df/SDTVMGP.png",Selfsat MotoGP
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd
