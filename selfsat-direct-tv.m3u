@@ -1245,10 +1245,30 @@ https://d38d8jwr5u7ckx.cloudfront.net/v1/master/2235ea0b65a152869ea53a8429808cfe
 https://php.946985.filegear-sg.me/mytv265.php?id=TVG
 
 #EXTINF:-1  group-title="Others" tvg-id="Local.Programming.Dummy.us" tvg-chno="989" tvg-logo="https://i.ibb.co/PZnQCP3m/SDTV.png",SDTV03
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.6972359084 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_key=437a4a8dfb314f81883c7894c99e72bf:e95073f71af10f85067c5d8bc509f667
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(HBOH)/master.mpd
 
 
 #EXTINF:-1  group-title="Others" tvg-id="Local.Programming.Dummy.us" tvg-chno="990" tvg-logo="https://i.ibb.co/PZnQCP3m/SDTV.png",SDTV04
-
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.6972359084 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_key=98e8255fae9b41aebb334645a916c82b:3b631ef06c2782808a6d53ff0e24d9e3
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(HBOF)/master.mpd
 
 #EXTINF:-1  group-title="Others" tvg-id="Local.Programming.Dummy.us" tvg-chno="991" tvg-logo="https://i.ibb.co/PZnQCP3m/SDTV.png",SDTV05
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.6972359084 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_key=b83391c0f7c64142baa326b101c9f3d4:1ea53c247b115d6c3bb37a4d0485a37c
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Cinemax)/master.mpd
 
+#EXTINF:-1  group-title="Others" tvg-id="Local.Programming.Dummy.us" tvg-chno="988" tvg-logo="https://i.ibb.co/PZnQCP3m/SDTV.png",SDTV06
+
+#EXTINF:-1  group-title="Others" tvg-id="Local.Programming.Dummy.us" tvg-chno="988" tvg-logo="https://i.ibb.co/PZnQCP3m/SDTV.png",SDTV07
