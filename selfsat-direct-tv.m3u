@@ -376,7 +376,7 @@ https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
 #EXTINF:-1  group-title="Indian" tvg-id="Vendhar.TV.in" tvg-chno="313" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/ce5de13ed1621e06c89426c3f9665e69.png",Vendhar TV
 https://cdn.pishow.tv/ott/live/1271/master.m3u8
 
-#EXTINF:-1  group-title="Indian" tvg-id="Jaya.TV.HD.in" tvg-chno="314" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Jaya%20TV%20HD.png",Jaya TV
+#EXTINF:-1  group-title="Indian" tvg-id="Jaya.TV.HD.in" tvg-chno="314" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/87/Jaya_HD.jpg/revision/latest?cb=20200817140538",Jaya TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=240e85c531b3557b9f80f460de9d3632:1e152dddc7f6e7d7ff8bbea884907c24
 https://login.bheem.tv/bpk-tv/22376/output/index.mpd?
