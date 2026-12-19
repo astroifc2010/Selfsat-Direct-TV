@@ -2,6 +2,7 @@
 
 
 #############################################################FTA/Local##################################################################
+#EXTINF:-1 group-logo="https://i.ibb.co/VWRcsYS7/SDTVICON06.png"
 
 #EXTINF:-1  group-title="FTA/Local" tvg-id="plex.tv.Stingray.Naturescape.plex" tvg-chno="100" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d12329eda6e3dcc1f42ce2a350a4623d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1750260369972_Stingray_naturescape_HUDlogo_centered_260x147.png",Stingray Naturescape
 https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
@@ -170,6 +171,7 @@ https://abslive.akamaized.net/dash/live/2099522/gnews3/manifest.mpd
 https://family-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6203-playout/master.m3u8
 
 ################################################################Oriental################################################################
+#EXTINF:-1 group-logo="https://i.ibb.co/PGNHps6k/SDTVICON11.png"
 
 #EXTINF:-1  group-title="Oriental" tvg-id="astro274" tvg-chno="201" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/8D56EE30-95BC-4047-B13F-CF2E5C5F84F8/0-16x9.png?width=530",tvN Movies
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -321,6 +323,7 @@ http://211.72.174.95:8115/0.ts
 
 
 #################################################################Indian#################################################################
+#EXTINF:-1 group-logo="https://i.ibb.co/zhvTBC9S/SDTVICON10.png"
 
 #EXTINF:-1  group-title="Indian" tvg-id="Polimer.TV.in" tvg-chno="301" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/57b303557fb3de635213a6a9911c4ad8.png",Polimer TV
 https://cdn.pishow.tv/ott/live/1241/master.m3u8
@@ -494,6 +497,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5089/default_primary.mpd
 
 
 #################################################################News###################################################################
+#EXTINF:-1 group-logo="https://i.ibb.co/HTWhrV9h/SDTVICON05.png"
 
 #EXTINF:-1  group-title="News" tvg-id="astro366" tvg-chno="401" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/BBC_News_2022_%28Alt%2C_boxed%29.svg/revision/latest?cb=20220425110627",BBC News
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -603,6 +607,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/900/default_primary.mpd
 
 
 #############################################################Knowledge##################################################################
+#EXTINF:-1 group-logo="https://i.ibb.co/dwwPv7h1/SDTVICON02.png"
 
 #EXTINF:-1  group-title="Knowledge" tvg-id="astro376" tvg-chno="501" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6d/Discovery_white_2019.svg/revision/latest?cb=20210804150956",Discovery Channel
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -682,6 +687,7 @@ https://amg01076-amg01076c8-mytvsuper-apac-7918.playouts.now.amagi.tv/playlist/a
 https://amg00090-blueantllc-lovenatureau-samsungnz-r3iaz.amagi.tv/playlist/amg00090-blueantllc-lovenatureau-samsungnz/playlist.m3u8
 
 ###################################################################Kids#################################################################
+#EXTINF:-1 group-logo="https://i.ibb.co/zT6Xs1H5/SDTVICON01.png"
 
 #EXTINF:-1  group-title="Kids" tvg-id="Local.Programming.Dummy.us" tvg-chno="551" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/kiddo.png",Kiddo+
 #KODIPROP:inputstream=inputstream.adaptive
@@ -748,6 +754,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=214
 
 
 #################################################################Variety################################################################
+#EXTINF:-1 group-logo="https://i.ibb.co/cSwXWQp3/SDTVICON03.png"
 
 #EXTINF:-1  group-title="Variety" tvg-id="astro131" tvg-chno="601" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/60/AXN_2015_logo_white.svg/revision/latest?cb=20250822160713",AXN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -897,6 +904,7 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99991105/hls/master.m3u8?includeAsset
 
 
 ################################################################Movies##################################################################
+#EXTINF:-1 group-logo="https://i.ibb.co/2YM6ZD11/SDTVICON08.png"
 
 #EXTINF:-1  group-title="Movies" tvg-id="astro604" tvg-chno="651" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/88/Astro_Showtime_%28Mar_2026%29.png/revision/latest?cb=20260228003007",Astro Showtime
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -986,6 +994,7 @@ https://amg00735-amg00735c46-astrosooka-singapore-7044.playouts.now.amagi.tv/pla
 
 
 #################################################################Sports#################################################################
+#EXTINF:-1 group-logo="https://i.ibb.co/FLKm9WnZ/SDTVICON09.png"
 
 #EXTINF:-1  group-title="Sports" tvg-id="99951601" tvg-chno="701" tvg-logo="https://media.unreel.me/prod/freelivesports/logo/093d2e50-386f-4b8b-bc9e-d6ed59b9c5bc",Sports Illustrated TV
 https://s11host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config14/dist/localnow/235/hls/master/playlist.m3u8?ads.cdnhost=s11host3.localnow.api.cms.amdvids.com&ads.playbackid=CC63F1D9-7CF2-41EB-B97D-984C1320E32B&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=CC63F1D9-7CF2-41EB-B97D-984C1320E32B&ads.n4=content_name&ads.v4=Sports%20Illustrated%20TV&ads.n21=content_custom_3_param&ads.v21=channel&ads.n22=w&ads.v22=1920&ads.n23=device_model&ads.v23=&ads.n24=device_type&ads.v24=&ads.n25=ifa_type&ads.v25=&ads.n26=dnt&ads.v26=&ads.n27=content_custom_2_param&ads.v27=AMDB013682&ads.n28=channel_language&ads.v28=en&ads.n29=h&ads.v29=1080&ads.n30=app_store_url&ads.v30=&ads.n31=content_livestream&ads.v31=1&ads.n32=channel_brand_id&ads.v32=AMDB013682&ads.n33=device_make&ads.v33=&ads.n34=app_name&ads.v34=&ads.n35=content_producer_name&ads.v35=Navio%20Networks%20INC&ads.n36=channel_title&ads.v36=Sports%20Illustrated%20TV&ads.n37=gpp&ads.v37=&ads.n38=channel_id&ads.v38=CC63F1D9-7CF2-41EB-B97D-984C1320E32B&ads.n39=channel_corp&ads.v39=Navio%20Networks%20INC&ads.n40=us_privacy&ads.v40=1NYY&ads.n41=content_custom_1_param&ads.v41=CC63F1D9-7CF2-41EB-B97D-984C1320E32B&ads.n42=channel_ext_id&ads.v42=&ads.n43=content_provider&ads.v43=sports-illustrated&ads.n44=url&ads.v44=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n45=network_name&ads.v45=sports-illustrated&ads.n46=gpp_sid&ads.v46=&ads.n47=ua&ads.v47=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n48=content_type&ads.v48=channel&ads.n49=ip&ads.v49=187.14.239.54&ads.n50=channel_rating&ads.v50=TV-PG&ads.n51=pos&ads.v51=midroll&ads.n52=channel_name&ads.v52=Sports%20Illustrated%20TV&ads.n53=channel_genre&ads.v53=Sports&ads.n54=channel_company_id&ads.v54=AMDP500508&ads.n55=did&ads.v55=&ads.n56=app_bundle&ads.v56=&ads.n57=app_version&ads.v57=0.0.0&ads.n58=cust_devicename&ads.v58=desktop_web
@@ -1235,6 +1244,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/938NOW_PREM
 
 
 ###############################################################Foreign##################################################################
+#EXTINF:-1 group-logo="https://i.ibb.co/JFx8PLrb/SDTVICON07.png"
 
 #EXTINF:-1  group-title="Foreign" tvg-id="France.24.(French).hk" tvg-chno="901" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/64/France_24_en_Fran%C3%A7ais.svg/revision/latest?cb=20231031204516",France 24 French
 https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_2300.m3u8
