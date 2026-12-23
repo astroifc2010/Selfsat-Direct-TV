@@ -526,7 +526,7 @@ https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8
 #EXTINF:-1  group-title="News" tvg-id="Sky.News.HD.uk" tvg-chno="417" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/18/Sky_News_Logo_Dark.svg/revision/latest?cb=20230506062909",Sky News
 https://xumo-drct-skynews-nc91a.fast.nbcuni.com/live/master.m3u8
 
-#EXTINF:-1  group-title="News" tvg-id="CNA.Originals.us" tvg-chno="418" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/epg-images/CNA/cna_logo.png",CNA Originals
+#EXTINF:-1  group-title="News" tvg-id="cnaoriginals" tvg-chno="418" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/epg-images/CNA/cna_logo.png",CNA Originals
 https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/ts-us-w2-n1/playlist/amg01082-cnafast-cnanews-rlaxxus/playlist.m3u8
 
 #EXTINF:-1  group-title="News" tvg-id="astro160" tvg-chno="421" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/07/BERNAMA2008.png/revision/latest?cb=20231218101320",Bernama TV
@@ -806,7 +806,7 @@ https://s7770.cdn.mytvnet.vn/pkg20/live_dzones/bbclifestyle.smil/manifest.mpd
 #EXTINF:-1  group-title="Variety" tvg-id="Concerto.hk" tvg-chno="618" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/CONCERTO400x200.png",Concerto
 https://amg01076-amg01076c14-mytvsuper-apac-7914.playouts.now.amagi.tv/playlist/amg01076-lightning-concerto-mytvsuperapac/playlist.m3u8
 
-#EXTINF:-1  group-title="Variety" tvg-id="AWE.Plus.us" tvg-chno="619" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/AWeplus_logo.png",AWE Plus
+#EXTINF:-1  group-title="Variety" tvg-id="aweplus" tvg-chno="619" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/AWeplus_logo.png",AWE Plus
 https://amg00450-amg00450c4-rlaxx-gb-7704.playouts.now.amagi.tv/playlist/amg00450-herringnetworkfast-aweplus-rlaxxgb/playlist.m3u8
 
 #EXTINF:-1  group-title="Variety" tvg-id="astro447" tvg-chno="620" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/11/Lifetime_2020.svg/revision/latest?cb=20200203171509",Lifetime
@@ -859,7 +859,7 @@ https://travelxp-travelxp-5-eu.xiaomi.wurl.tv/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-flashcon-digdayahd-1.dens.tv/h/h202/index.m3u8
 
-#EXTINF:-1  group-title="Variety" tvg-id="Smart.Healthy.Green.Living.us" tvg-chno="633" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/SHGL/200x400_Logo.png",Smart Healthy Green Living
+#EXTINF:-1  group-title="Variety" tvg-id="smarthealthygreenliving" tvg-chno="633" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/SHGL/200x400_Logo.png",Smart Healthy Green Living
 https://amg16109-amg16109c1-rlaxx-us-7037.playouts.now.amagi.tv/playlist/amg16109-shglivingnetwork-smarthealthygreenliving-rlaxxus/playlist.m3u8
 
 #EXTINF:-1  group-title="Variety" tvg-id="astro369" tvg-chno="634" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/37/C%26I_logo.svg/revision/latest?cb=20190613183256",Crime & Investigation
